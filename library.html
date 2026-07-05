@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Publishing Library | Leon P. Hartmann</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: Arial, sans-serif;
+      background: #0d0f14;
+      color: #f5f5f5;
+      line-height: 1.6;
+    }
+    a { color: inherit; text-decoration: none; }
+    .container { max-width: 1100px; margin: auto; padding: 60px 24px; }
+    header {
+      background:#11151f;
+      border-bottom:1px solid #252936;
+    }
+    .nav {
+      padding:20px 24px;
+      display:flex;
+      justify-content:center;
+      gap:35px;
+      flex-wrap:wrap;
+    }
+    .nav a { color:#d6b36a; font-weight:bold; }
+    h1 {
+      font-size: clamp(42px, 7vw, 72px);
+      color:#d6b36a;
+      text-align:center;
+      margin-bottom:20px;
+    }
+    h2 {
+      font-size:36px;
+      margin:50px 0 20px;
+      color:#d6b36a;
+    }
+    .intro {
+      max-width:760px;
+      margin:0 auto 40px;
+      text-align:center;
+      color:#d0d0d0;
+      font-size:20px;
+    }
+    .grid {
+      display:grid;
+      grid-template-columns:repeat(auto-fit, minmax(240px, 1fr));
+      gap:22px;
+      margin-top:25px;
+    }
+    .card {
+      background:#151924;
+      border:1px solid #252936;
+      border-radius:18px;
+      padding:26px;
+      box-shadow:0 10px 30px rgba(0,0,0,.25);
+    }
+    .card img {
+      width:100%;
+      border-radius:12px;
+      margin-bottom:16px;
+    }
+    .card h3 {
+      color:#fff;
+      margin-bottom:10px;
+      font-size:22px;
+    }
+    .card p { color:#cfcfcf; }
+    .btn {
+      display:inline-block;
+      padding:12px 24px;
+      border-radius:999px;
+      border:1px solid #d6b36a;
+      color:#d6b36a;
+      font-weight:bold;
+      margin-top:16px;
+    }
+    footer {
+      text-align:center;
+      padding:40px 20px;
+      color:#999;
+      border-top:1px solid #252936;
+      margin-top:50px;
+    }
+  </style>
+</head>
+
+<body>
+
+<header>
+  <div class="nav">
+    <a href="index.html">Home</a>
+    <a href="index.html#about">About</a>
+    <a href="index.html#services">Services</a>
+    <a href="library.html">Library</a>
+    <a href="index.html#contact">Contact</a>
+  </div>
+</header>
+
+<main class="container">
+
+  <h1>Publishing Library</h1>
+
+  <p class="intro">
+    A growing collection of books, publishing resources and practical guides for authors,
+    self-publishers and freelancers.
+  </p>
+
+  <h2>English Books</h2>
+  <div class="grid">
+    <div class="card">
+      <img src="chatgpt-beginners.png" alt="ChatGPT for Beginners book cover">
+      <h3>ChatGPT for Beginners</h3>
+      <p>Your first step into the world of AI.</p>
+      <a class="btn" href="https://www.amazon.com/dp/B0CTHR9JL1" target="_blank">View on Amazon</a>
+    </div>
+
+    <div class="card">
+      <img src="chatgpt-freelancers.png" alt="ChatGPT for Freelancers book cover">
+      <h3>ChatGPT for Freelancers</h3>
+      <p>Use AI to improve productivity, workflow, and client communication.</p>
+      <a class="btn" href="https://www.amazon.com/dp/B0F2J3T6ZS" target="_blank">View on Amazon</a>
+    </div>
+
+    <div class="card">
+      <img src="chatgpt-side-hustles.png" alt="ChatGPT for Side Hustles book cover">
+      <h3>ChatGPT for Side Hustles</h3>
+      <p>Explore practical AI-powered ideas for building additional income.</p>
+      <a class="btn" href="https://www.amazon.com/dp/B0D8HDYHBP" target="_blank">View on Amazon</a>
+    </div>
+  </div>
+
+  <h2>Deutsch</h2>
+  <div class="grid">
+    <div class="card">
+      <img src="Vom-Faulenzer-zum-Freelancer-Band-1 .png" alt="Vom Faulenzer zum Freelancer Band 1 book cover">
+      <h3>Vom Faulenzer zum Freelancer – Band 1</h3>
+      <p>Der praktische Einstieg in Selbstständigkeit, Online-Business und neue Möglichkeiten.</p>
+      <a class="btn" href="https://www.amazon.de/dp/B0CW1KSJV9" target="_blank">View on Amazon</a>
+    </div>
+
+    <div class="card">
+      <img src="Vom-Faulenzer-zum-Freelancer-Band-2.png" alt="Vom Faulenzer zum Freelancer Band 2 book cover">
+      <h3>Vom Faulenzer zum Freelancer – Band 2</h3>
+      <p>Mehr Praxis, mehr Struktur und weitere Schritte für den eigenen Weg.</p>
+      <a class="btn" href="https://www.amazon.de/dp/B0CX11S7DQ" target="_blank">View on Amazon</a>
+    </div>
+
+    <div class="card">
+      <img src="Vom-Faulenzer-zum-Freelancer-Band-3.png" alt="Vom Faulenzer zum Freelancer Band 3 book cover">
+      <h3>Vom Faulenzer zum Freelancer – Band 3</h3>
+      <p>Der nächste Baustein für alle, die ihr Online-Business weiter ausbauen wollen.</p>
+      <a class="btn" href="https://www.amazon.de/dp/B0GWSG7CT3" target="_blank">View on Amazon</a>
+    </div>
+  </div>
+
+  <h2>Español</h2>
+  <div class="grid">
+    <div class="card">
+      <img src="ChatGPT-para-Principiantes-1.jpg" alt="ChatGPT para Principiantes book cover">
+      <h3>ChatGPT para Principiantes</h3>
+      <p>Aprende a ganar dinero online con ChatGPT, incluso si eres principiante.</p>
+      <a class="btn" href="https://www.amazon.es/dp/B0DZD8NBG8" target="_blank">View on Amazon</a>
+    </div>
+
+    <div class="card">
+      <img src="ChatGPT-para-Freelancers-2.jpg" alt="ChatGPT para Freelancers book cover">
+      <h3>ChatGPT para Freelancers</h3>
+      <p>Descubre cómo utilizar la inteligencia artificial para ofrecer servicios y generar ingresos como freelancer.</p>
+      <a class="btn" href="https://www.amazon.es/dp/B0DF7WSDMC" target="_blank">View on Amazon</a>
+    </div>
+
+    <div class="card">
+      <img src="ChatGPT-para-Ganar-Dinero-3.jpg" alt="ChatGPT para Ganar Dinero book cover">
+      <h3>ChatGPT para Ganar Dinero</h3>
+      <p>10 ideas prácticas para crear nuevas fuentes de ingresos con inteligencia artificial.</p>
+      <a class="btn" href="https://www.amazon.es/dp/B0GS8ZMDR7" target="_blank">View on Amazon</a>
+    </div>
+  </div>
+
+  <h2>Publishing Resources</h2>
+  <div class="grid">
+    <div class="card">
+      <h3>Amazon KDP Guides</h3>
+      <p>Practical publishing guides for authors who want to publish professionally.</p>
+      <a class="btn" href="#">Coming Soon</a>
+    </div>
+
+    <div class="card">
+      <h3>Book Description Tips</h3>
+      <p>Resources for writing clearer, stronger and more professional Amazon book descriptions.</p>
+      <a class="btn" href="#">Coming Soon</a>
+    </div>
+
+    <div class="card">
+      <h3>A+ Content Resources</h3>
+      <p>Ideas and examples for improving your Amazon book page presentation.</p>
+      <a class="btn" href="#">Coming Soon</a>
+    </div>
+  </div>
+
+</main>
+
+<footer>
+  © 2026 Leon P. Hartmann · Publishing Library
+</footer>
+
+</body>
+</html>
